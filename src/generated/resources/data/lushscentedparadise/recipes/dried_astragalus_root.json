@@ -1,8 +1,0 @@
-{
-  "type": "lushscentedparadise:drying",
-  "dryingTime": 600,
-  "input": {
-    "item": "lushscentedparadise:astragalus_root"
-  },
-  "output": "lushscentedparadise:dried_astragalus_root"
-}

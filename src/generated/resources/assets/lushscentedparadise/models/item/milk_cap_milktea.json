@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "lushscentedparadise:item/tea/milk_cap_milktea"
-  }
-}

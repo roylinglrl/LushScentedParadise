@@ -1,8 +1,0 @@
-{
-  "type": "lushscentedparadise:drying",
-  "dryingTime": 600,
-  "input": {
-    "item": "lushscentedparadise:herbaceous_peony"
-  },
-  "output": "lushscentedparadise:dried_herbaceous_peony"
-}

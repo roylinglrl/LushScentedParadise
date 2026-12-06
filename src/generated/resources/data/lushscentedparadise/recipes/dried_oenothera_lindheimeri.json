@@ -1,8 +1,0 @@
-{
-  "type": "lushscentedparadise:drying",
-  "dryingTime": 600,
-  "input": {
-    "item": "lushscentedparadise:oenothera_lindheimeri"
-  },
-  "output": "lushscentedparadise:dried_oenothera_lindheimeri"
-}

@@ -1335,7 +1335,7 @@ public class ModFoods {
     // 冰红茶
     public static final FoodProperties ICE_BLACK_TEA_P = new FoodProperties.Builder()
             .nutrition(0).saturationMod(0f)
-            .effect(() -> new MobEffectInstance(ModEffects.FAST_FALLING.get(), 3600, 0), 1.0F).build();
+            .effect(() -> new MobEffectInstance(ModEffects.FAST_FALLING.get(), 600, 0), 1.0F).build();
     public static final RegistryObject<Item> ICE_BLACK_TEA = TEAS.register("ice_black_tea", () -> new tea(new Item.Properties().food(ModFoods.ICE_BLACK_TEA_P).stacksTo(16).rarity(Rarity.UNCOMMON), 25)
     {
         @Override
