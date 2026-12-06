@@ -1,9 +1,0 @@
-{
-  "type": "forge:add_features",
-  "biomes": [
-    "minecraft:swamp",
-    "minecraft:mangrove_swamp"
-  ],
-  "features": "lushscentedparadise:wild_mint",
-  "step": "vegetal_decoration"
-}

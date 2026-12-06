@@ -1,8 +1,0 @@
-{
-  "type": "lushscentedparadise:drying",
-  "dryingTime": 600,
-  "input": {
-    "item": "lushscentedparadise:lavender"
-  },
-  "output": "lushscentedparadise:dried_lavender"
-}

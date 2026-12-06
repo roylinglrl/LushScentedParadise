@@ -13,7 +13,7 @@ import net.minecraft.world.inventory.AbstractContainerMenu;
 import net.minecraft.world.inventory.ContainerData;
 import net.minecraft.world.inventory.SimpleContainerData;
 import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.CampfireBlock;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraftforge.common.capabilities.Capability;
@@ -23,6 +23,7 @@ import net.minecraftforge.items.ItemStackHandler;
 import net.royling.LushScentedParadise.Registry.ModBlockEntities;
 import net.royling.LushScentedParadise.Registry.ModItems;
 import net.royling.LushScentedParadise.Registry.ModRecipeTypes;
+import net.royling.LushScentedParadise.util.ModTags;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 
@@ -135,7 +136,8 @@ public class TeapotBlockEntity extends BlockEntity implements MenuProvider {
     }
     public void updateHeatingState() {
         BlockState below = Objects.requireNonNull(level).getBlockState(worldPosition.below());
-        boolean heatedNow = below.is(Blocks.CAMPFIRE) || below.is(Blocks.SMOKER);
+        boolean heatedNow = (below.getBlock() instanceof CampfireBlock && below.getValue(CampfireBlock.LIT))
+                || below.is(ModTags.Blocks.HEAT_SOURCE);
         if (heatedNow != isHeated) {
             isHeated = heatedNow;
             level.setBlock(worldPosition, getBlockState().setValue(TeapotBlock.HEATED, isHeated), 3);

@@ -1,8 +1,0 @@
-{
-  "type": "lushscentedparadise:drying",
-  "dryingTime": 600,
-  "input": {
-    "item": "minecraft:dandelion"
-  },
-  "output": "lushscentedparadise:dried_dandelion"
-}

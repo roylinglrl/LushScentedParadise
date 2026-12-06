@@ -1,8 +1,0 @@
-{
-  "type": "lushscentedparadise:drying",
-  "dryingTime": 600,
-  "input": {
-    "item": "lushscentedparadise:mint_leave"
-  },
-  "output": "lushscentedparadise:dried_mint_leave"
-}

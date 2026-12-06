@@ -1,8 +1,0 @@
-{
-  "type": "lushscentedparadise:drying",
-  "dryingTime": 600,
-  "input": {
-    "item": "minecraft:oxeye_daisy"
-  },
-  "output": "lushscentedparadise:dried_oxeye_daisy"
-}

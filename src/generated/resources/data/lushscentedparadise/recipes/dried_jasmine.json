@@ -1,8 +1,0 @@
-{
-  "type": "lushscentedparadise:drying",
-  "dryingTime": 600,
-  "input": {
-    "item": "lushscentedparadise:jasmine"
-  },
-  "output": "lushscentedparadise:dried_jasmine"
-}

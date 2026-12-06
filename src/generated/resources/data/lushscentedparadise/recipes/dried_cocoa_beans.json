@@ -1,8 +1,0 @@
-{
-  "type": "lushscentedparadise:drying",
-  "dryingTime": 600,
-  "input": {
-    "item": "minecraft:cocoa_beans"
-  },
-  "output": "lushscentedparadise:dried_cocoa_beans"
-}

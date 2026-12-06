@@ -1,8 +1,0 @@
-{
-  "type": "lushscentedparadise:drying",
-  "dryingTime": 600,
-  "input": {
-    "item": "minecraft:rose_bush"
-  },
-  "output": "lushscentedparadise:dried_rose"
-}

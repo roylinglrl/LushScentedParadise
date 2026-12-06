@@ -1,8 +1,0 @@
-{
-  "type": "lushscentedparadise:drying",
-  "dryingTime": 600,
-  "input": {
-    "item": "minecraft:poppy"
-  },
-  "output": "lushscentedparadise:dried_poppy"
-}

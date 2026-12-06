@@ -1,8 +1,0 @@
-{
-  "type": "lushscentedparadise:drying",
-  "dryingTime": 600,
-  "input": {
-    "item": "botania:light_blue_petal"
-  },
-  "output": "lushscentedparadise:dried_light_blue_petal"
-}

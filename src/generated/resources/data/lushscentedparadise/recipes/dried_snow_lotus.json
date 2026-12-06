@@ -1,8 +1,0 @@
-{
-  "type": "lushscentedparadise:drying",
-  "dryingTime": 600,
-  "input": {
-    "item": "lushscentedparadise:snow_lotus"
-  },
-  "output": "lushscentedparadise:dried_snow_lotus"
-}

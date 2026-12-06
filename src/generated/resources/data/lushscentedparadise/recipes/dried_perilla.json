@@ -1,8 +1,0 @@
-{
-  "type": "lushscentedparadise:drying",
-  "dryingTime": 600,
-  "input": {
-    "item": "lushscentedparadise:perilla"
-  },
-  "output": "lushscentedparadise:dried_perilla"
-}
